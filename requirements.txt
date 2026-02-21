@@ -1,0 +1,28 @@
+# Core AI Framework
+crewai>=0.28.0
+langchain>=0.1.0
+langchain-google-genai>=1.0.0
+google-generativeai>=0.3.0
+
+# Resume Parsing
+pypdf>=3.17.0
+python-docx>=1.1.0
+pdfplumber>=0.10.0
+
+# UI Framework
+streamlit>=1.31.0
+streamlit-option-menu>=0.3.12
+
+# Data Processing
+pandas>=2.0.0
+numpy>=1.24.0
+
+# Visualization
+plotly>=5.18.0
+matplotlib>=3.8.0
+
+# Environment Management
+python-dotenv>=1.0.0
+
+# Utilities
+python-magic-bin>=0.4.14; platform_system == "Windows"

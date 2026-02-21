@@ -1,0 +1,56 @@
+🚨 IMPORTANT: BEFORE RUNNING THE APP 🚨
+=====================================
+
+Your system is 99% ready! Just ONE more step:
+
+📝 ADD YOUR GOOGLE GEMINI API KEY
+----------------------------------
+
+1. Open the file: .env
+2. Replace "your-google-api-key-here" with your actual Google Gemini API key
+3. It should look like this:
+   GOOGLE_API_KEY=AIzaSyXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+
+🔑 How to Get a Google Gemini API Key:
+---------------------------------------
+1. Go to: https://aistudio.google.com/app/apikey
+2. Sign in with your Google account
+3. Click "Create API Key"
+4. Copy the key (starts with "AIza")
+5. Paste it in the .env file
+
+💰 Cost: FREE TIER AVAILABLE!
+------------------------------
+- 15 requests per minute
+- 1 million tokens per minute
+- 1,500 requests per day
+- Perfect for testing and production use!
+- Much cheaper than OpenAI!
+
+🚀 AFTER ADDING YOUR API KEY:
+-----------------------------
+
+Run the app with:
+    streamlit run app.py
+
+Or double-click:
+    run.bat (Windows)
+
+The app will open automatically in your browser!
+
+✨ WHAT TO EXPECT:
+------------------
+- Beautiful purple/blue gradient UI
+- Interactive charts and visualizations
+- Real-time resume analysis powered by Google Gemini
+- Match scores and recommendations
+- Export functionality
+
+📚 Need Help?
+-------------
+- Read: START_HERE.md
+- Quick start: QUICK_START.md
+- Full docs: README.md
+
+=====================================
+Once you add your API key, you're ready to go! 🎉
