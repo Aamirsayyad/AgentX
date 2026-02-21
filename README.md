@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🚀 AI-Powered Resume Screening & Ranking System
 
 A production-ready, intelligent resume screening system built with **CrewAI**, **Streamlit**, and **Google Gemini**. Features a modern UI, advanced resume parsing, and accurate AI-driven candidate evaluation.
@@ -462,3 +463,6 @@ For issues, questions, or suggestions:
 ---
 
 **Built with ❤️ for better hiring decisions**
+=======
+# AgentX
+>>>>>>> c12fb07c506c34dca97e54e5373cc8c2ee47bd87
